@@ -221,11 +221,12 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                         icon: Icons.dark_mode_outlined,
                         iconColor: Colors.indigo,
                         label: 'Mode Gelap',
-                        subtitle: 'Aktifkan tema gelap (segera hadir)',
+                        subtitle: 'Aktifkan tema gelap aplikasi',
                         value: _darkMode,
                         onChanged: (v) async {
                           setState(() => _darkMode = v);
-                          await PrefsService.instance.setDarkMode(v);
+                          // Beritahu MaterialApp untuk berganti tema secara langsung
+                          await ref.read(themeModeProvider.notifier).toggle(v);
                         },
                       ),
                     ],

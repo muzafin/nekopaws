@@ -257,4 +257,109 @@ class AppTheme {
       ),
     );
   }
+
+  static ThemeData get darkTheme {
+    return ThemeData(
+      useMaterial3: true,
+      brightness: Brightness.dark,
+      colorScheme: ColorScheme.dark(
+        primary: AppColors.primary,
+        onPrimary: AppColors.onPrimary,
+        primaryContainer: const Color(0xFF5C2D00),
+        onPrimaryContainer: const Color(0xFFFFDCC2),
+        secondary: AppColors.secondary,
+        onSecondary: AppColors.onSecondary,
+        secondaryContainer: const Color(0xFF3D2600),
+        onSecondaryContainer: const Color(0xFFFFDDB8),
+        tertiary: AppColors.tertiary,
+        onTertiary: Colors.white,
+        surface: const Color(0xFF1C1B1F),
+        onSurface: const Color(0xFFE6E1E5),
+        onSurfaceVariant: const Color(0xFFCAC4D0),
+        outline: const Color(0xFF938F99),
+        outlineVariant: const Color(0xFF49454F),
+        error: AppColors.error,
+        onError: Colors.white,
+        inverseSurface: const Color(0xFFE6E1E5),
+        onInverseSurface: const Color(0xFF313033),
+        inversePrimary: AppColors.primary,
+        surfaceTint: AppColors.primary,
+      ),
+      scaffoldBackgroundColor: const Color(0xFF121212),
+      textTheme: GoogleFonts.hankenGroteskTextTheme(
+        const TextTheme(
+          displayLarge: TextStyle(fontSize: 57, fontWeight: FontWeight.w700, letterSpacing: -0.25, color: Color(0xFFE6E1E5)),
+          headlineLarge: TextStyle(fontSize: 32, fontWeight: FontWeight.w600, color: Color(0xFFE6E1E5)),
+          headlineMedium: TextStyle(fontSize: 28, fontWeight: FontWeight.w600, color: Color(0xFFE6E1E5)),
+          titleMedium: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, letterSpacing: 0.15, color: Color(0xFFE6E1E5)),
+          bodyLarge: TextStyle(fontSize: 16, fontWeight: FontWeight.w400, color: Color(0xFFE6E1E5)),
+          bodyMedium: TextStyle(fontSize: 14, fontWeight: FontWeight.w400, color: Color(0xFFCAC4D0)),
+          labelMedium: TextStyle(fontSize: 12, fontWeight: FontWeight.w500, color: Color(0xFFCAC4D0)),
+          labelSmall: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: Color(0xFFCAC4D0)),
+        ),
+      ),
+      appBarTheme: AppBarTheme(
+        backgroundColor: const Color(0xFF1C1B1F),
+        foregroundColor: const Color(0xFFE6E1E5),
+        elevation: 0,
+        scrolledUnderElevation: 1,
+        titleTextStyle: GoogleFonts.hankenGrotesk(
+          fontSize: 20,
+          fontWeight: FontWeight.w700,
+          color: AppColors.primary,
+        ),
+      ),
+      navigationBarTheme: NavigationBarThemeData(
+        backgroundColor: const Color(0xFF1C1B1F),
+        indicatorColor: AppColors.primary.withValues(alpha: 0.2),
+        iconTheme: WidgetStateProperty.resolveWith((states) {
+          if (states.contains(WidgetState.selected)) {
+            return const IconThemeData(color: AppColors.primary);
+          }
+          return const IconThemeData(color: Color(0xFFCAC4D0));
+        }),
+        labelTextStyle: WidgetStateProperty.resolveWith((states) {
+          if (states.contains(WidgetState.selected)) {
+            return GoogleFonts.jetBrainsMono(fontSize: 11, fontWeight: FontWeight.w500, color: AppColors.primary);
+          }
+          return GoogleFonts.jetBrainsMono(fontSize: 11, fontWeight: FontWeight.w500, color: const Color(0xFFCAC4D0));
+        }),
+        elevation: 0,
+        surfaceTintColor: Colors.transparent,
+      ),
+      cardTheme: CardThemeData(
+        color: const Color(0xFF2C2C2C),
+        elevation: 0,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(16),
+          side: BorderSide(color: AppColors.primary.withValues(alpha: 0.15), width: 1),
+        ),
+        margin: EdgeInsets.zero,
+      ),
+      inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: const Color(0xFF2C2C2C),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
+        border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: Color(0xFF49454F), width: 1)),
+        enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: Color(0xFF49454F), width: 1)),
+        focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: AppColors.primary, width: 2)),
+        errorBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: AppColors.error, width: 1)),
+        focusedErrorBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: const BorderSide(color: AppColors.error, width: 2)),
+        labelStyle: GoogleFonts.jetBrainsMono(fontSize: 12, fontWeight: FontWeight.w500, color: const Color(0xFFCAC4D0)),
+        hintStyle: GoogleFonts.hankenGrotesk(fontSize: 16, color: const Color(0xFF938F99)),
+      ),
+      chipTheme: ChipThemeData(
+        backgroundColor: const Color(0xFF2C2C2C),
+        labelStyle: GoogleFonts.jetBrainsMono(fontSize: 12, fontWeight: FontWeight.w500, color: const Color(0xFFCAC4D0)),
+        shape: const StadiumBorder(),
+        side: BorderSide.none,
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+      ),
+      dividerTheme: DividerThemeData(
+        color: const Color(0xFF49454F).withValues(alpha: 0.5),
+        thickness: 0.5,
+        space: 0,
+      ),
+    );
+  }
 }

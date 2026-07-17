@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:nekopaws/core/services/prefs_service.dart';
 import 'package:nekopaws/features/cats/data/models/cat_models.dart';
@@ -29,6 +30,21 @@ final isLoggedInProvider = Provider<bool>((ref) {
 final currentUserIdProvider = Provider<String?>((ref) {
   return ref.watch(prefsServiceProvider).userId;
 });
+
+/// Provider ThemeMode — bisa diubah dari ProfileScreen
+final themeModeProvider = StateNotifierProvider<ThemeModeNotifier, ThemeMode>((ref) {
+  final isDark = PrefsService.instance.isDarkMode;
+  return ThemeModeNotifier(isDark ? ThemeMode.dark : ThemeMode.light);
+});
+
+class ThemeModeNotifier extends StateNotifier<ThemeMode> {
+  ThemeModeNotifier(super.initial);
+
+  Future<void> toggle(bool isDark) async {
+    state = isDark ? ThemeMode.dark : ThemeMode.light;
+    await PrefsService.instance.setDarkMode(isDark);
+  }
+}
 
 // ---- Repositories ----
 
