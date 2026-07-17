@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "966801919489",
+    "project_id": "nekopaws-6cb04",
+    "storage_bucket": "nekopaws-6cb04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966801919489:android:fba9f0903002ab3a06fa00",
+        "android_client_info": {
+          "package_name": "com.nekopaws.nekopaws"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "966801919489-kovnueccv058rnh1g0rk3rrbunt38336.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nekopaws.nekopaws",
+            "certificate_hash": "18d8daa3dc5dcaea26a2ed2b32e6c338840bad45"
+          }
+        },
+        {
+          "client_id": "966801919489-6vl01m596156i78dd4dtdb9p08ralr4v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL-VVSLXzf3AcvG1Wa0j9WPWugo4xnw3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "966801919489-6vl01m596156i78dd4dtdb9p08ralr4v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
