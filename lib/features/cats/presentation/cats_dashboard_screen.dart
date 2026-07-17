@@ -21,7 +21,7 @@ class CatsDashboardScreen extends ConsumerWidget {
     final catsAsync = ref.watch(catsProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
         title: const Text('Kucingku'),
         centerTitle: false,
@@ -79,8 +79,8 @@ class CatsDashboardScreen extends ConsumerWidget {
           children: [
             Container(
               padding: const EdgeInsets.all(24),
-              decoration: const BoxDecoration(
-                color: AppColors.surfaceContainer,
+              decoration: BoxDecoration(
+                color: Theme.of(context).colorScheme.surfaceContainer,
                 shape: BoxShape.circle,
               ),
               child: const Icon(
@@ -212,7 +212,7 @@ class CatsDashboardScreen extends ConsumerWidget {
         width: 110,
         margin: EdgeInsets.only(right: isLast ? 0 : 16),
         decoration: BoxDecoration(
-          color: AppColors.surfaceWarm,
+          color: Theme.of(context).colorScheme.surfaceContainerLowest,
           borderRadius: BorderRadius.circular(16),
           border: Border.all(color: AppColors.outlineVariant, width: 1),
         ),

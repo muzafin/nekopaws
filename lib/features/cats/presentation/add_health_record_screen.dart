@@ -142,7 +142,7 @@ class _AddHealthRecordScreenState extends ConsumerState<AddHealthRecordScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
         title: const Text('Rekam Medis'),
         centerTitle: true,

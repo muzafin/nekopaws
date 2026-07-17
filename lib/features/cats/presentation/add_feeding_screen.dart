@@ -126,7 +126,7 @@ class _AddFeedingScreenState extends ConsumerState<AddFeedingScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
         title: const Text('Jadwal Makan'),
         centerTitle: true,

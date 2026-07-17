@@ -140,14 +140,14 @@ class _AdoptionScreenState extends ConsumerState<AdoptionScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       body: NestedScrollView(
         headerSliverBuilder: (context, innerBoxIsScrolled) => [
           SliverAppBar(
             expandedHeight: 160,
             floating: false,
             pinned: true,
-            backgroundColor: AppColors.surface,
+            backgroundColor: Theme.of(context).colorScheme.surface,
             elevation: 0,
             flexibleSpace: FlexibleSpaceBar(
               title: Text(
@@ -176,14 +176,14 @@ class _AdoptionScreenState extends ConsumerState<AdoptionScreen> {
           children: [
             // Search & Filter Bar
             Container(
-              color: AppColors.surface,
+              color: Theme.of(context).colorScheme.surface,
               padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
               child: Column(
                 children: [
                   // Search Field
                   Container(
                     decoration: BoxDecoration(
-                      color: AppColors.surfaceContainer,
+                      color: Theme.of(context).colorScheme.surfaceContainer,
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: TextField(
@@ -208,7 +208,7 @@ class _AdoptionScreenState extends ConsumerState<AdoptionScreen> {
                           label: Text(g),
                           selected: isSelected,
                           onSelected: (_) => setState(() => _filterGender = g),
-                          backgroundColor: AppColors.surfaceContainer,
+                          backgroundColor: Theme.of(context).colorScheme.surfaceContainer,
                           selectedColor: AppColors.primary.withValues(alpha: 0.15),
                           checkmarkColor: AppColors.primary,
                           labelStyle: TextStyle(
@@ -283,7 +283,7 @@ class _CatCard extends StatelessWidget {
       onTap: onTap,
       child: Container(
         decoration: BoxDecoration(
-          color: AppColors.surface,
+          color: Theme.of(context).colorScheme.surface,
           borderRadius: BorderRadius.circular(20),
           border: Border.all(color: AppColors.outlineVariant),
           boxShadow: const [
@@ -375,9 +375,9 @@ class _AdoptionDetailSheet extends StatelessWidget {
       minChildSize: 0.5,
       builder: (context, scrollController) {
         return Container(
-          decoration: const BoxDecoration(
-            color: AppColors.surface,
-            borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
+          decoration: BoxDecoration(
+            color: Theme.of(context).colorScheme.surface,
+            borderRadius: const BorderRadius.vertical(top: Radius.circular(28)),
           ),
           child: ListView(
             controller: scrollController,

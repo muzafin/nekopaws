@@ -175,10 +175,10 @@ class _ReportStrayScreenState extends ConsumerState<ReportStrayScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
         title: Text('Lapor Kucing Liar', style: AppTextStyles.headlineLgMobile.copyWith(color: AppColors.onBackground)),
-        backgroundColor: AppColors.surface,
+        backgroundColor: Theme.of(context).colorScheme.surface,
         elevation: 0,
         iconTheme: const IconThemeData(color: AppColors.primary),
       ),
@@ -196,7 +196,7 @@ class _ReportStrayScreenState extends ConsumerState<ReportStrayScreen> {
                   height: 200,
                   width: double.infinity,
                   decoration: BoxDecoration(
-                    color: AppColors.surface,
+                    color: Theme.of(context).colorScheme.surface,
                     borderRadius: BorderRadius.circular(16),
                     border: Border.all(color: AppColors.primary.withValues(alpha: 255 * 0.3)),
                     image: _imageFile != null

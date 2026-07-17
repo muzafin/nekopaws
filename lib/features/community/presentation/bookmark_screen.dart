@@ -64,10 +64,10 @@ class _BookmarkScreenState extends State<BookmarkScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
         title: Text('Bookmark Laporan', style: AppTextStyles.headlineLgMobile),
-        backgroundColor: AppColors.surface,
+        backgroundColor: Theme.of(context).colorScheme.surface,
         centerTitle: true,
         elevation: 0,
         actions: [
@@ -127,7 +127,7 @@ class _BookmarkScreenState extends State<BookmarkScreen> {
                       final bookmark = _bookmarks[index];
                       return Container(
                         decoration: BoxDecoration(
-                          color: AppColors.surface,
+                          color: Theme.of(context).colorScheme.surface,
                           borderRadius: BorderRadius.circular(16),
                           border: Border.all(color: AppColors.outlineVariant),
                           boxShadow: const [

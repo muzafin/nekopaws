@@ -283,7 +283,7 @@ class _SplashScreenState extends State<SplashScreen>
           width: 180,
           height: 4,
           decoration: BoxDecoration(
-            color: AppColors.surfaceContainer,
+            color: Theme.of(context).colorScheme.surfaceContainer,
             borderRadius: BorderRadius.circular(999),
           ),
           child: Align(

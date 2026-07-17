@@ -80,3 +80,14 @@ class AppColors {
   // Surface tint
   static const Color surfaceTint = Color(0xFF944A00);
 }
+
+/// Extension untuk mengambil warna yang adaptif terhadap tema (light/dark)
+extension AppColorsTheme on BuildContext {
+  Color get surfaceColor => Theme.of(this).colorScheme.surface;
+  Color get surfaceContainerColor => Theme.of(this).colorScheme.surfaceContainer;
+  Color get surfaceContainerLowColor => Theme.of(this).colorScheme.surfaceContainerLow;
+  Color get surfaceContainerLowestColor => Theme.of(this).colorScheme.surfaceContainerLowest;
+  Color get scaffoldColor => Theme.of(this).scaffoldBackgroundColor;
+  Color get onSurfaceColor => Theme.of(this).colorScheme.onSurface;
+  Color get onSurfaceVariantColor => Theme.of(this).colorScheme.onSurfaceVariant;
+}

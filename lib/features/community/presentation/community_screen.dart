@@ -69,13 +69,13 @@ class _CommunityScreenState extends ConsumerState<CommunityScreen> {
     final reportsAsync = ref.watch(strayReportsStreamProvider);
 
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
         title: Text(
           'Peta Komunitas',
           style: AppTextStyles.headlineLgMobile.copyWith(color: AppColors.onBackground),
         ),
-        backgroundColor: AppColors.surface,
+        backgroundColor: Theme.of(context).colorScheme.surface,
         elevation: 0,
         centerTitle: true,
         actions: [
@@ -173,7 +173,7 @@ class _CommunityScreenState extends ConsumerState<CommunityScreen> {
                     FloatingActionButton.small(
                       heroTag: 'my_location_btn',
                       onPressed: _getLocation,
-                      backgroundColor: AppColors.surface,
+                      backgroundColor: Theme.of(context).colorScheme.surface,
                       child: const Icon(Icons.my_location, color: AppColors.primary),
                     ),
                     const SizedBox(height: 16),
@@ -195,10 +195,10 @@ class _CommunityScreenState extends ConsumerState<CommunityScreen> {
                 maxChildSize: 0.6,
                 builder: (context, scrollController) {
                   return Container(
-                    decoration: const BoxDecoration(
-                      color: AppColors.surface,
-                      borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
-                      boxShadow: [
+                    decoration: BoxDecoration(
+                      color: Theme.of(context).colorScheme.surface,
+                      borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
+                      boxShadow: const [
                         BoxShadow(color: Colors.black12, blurRadius: 10, offset: Offset(0, -2)),
                       ],
                     ),
@@ -281,9 +281,9 @@ class _CommunityScreenState extends ConsumerState<CommunityScreen> {
 
             return Container(
               padding: const EdgeInsets.all(24),
-              decoration: const BoxDecoration(
-                color: AppColors.surface,
-                borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+              decoration: BoxDecoration(
+                color: Theme.of(context).colorScheme.surface,
+                borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
               ),
               child: Column(
                 mainAxisSize: MainAxisSize.min,

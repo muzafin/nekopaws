@@ -89,7 +89,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       body: Stack(
         children: [
           _buildDecorativeBlobs(),
@@ -116,7 +116,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                           ),
                           padding: EdgeInsets.zero,
                           style: IconButton.styleFrom(
-                            backgroundColor: AppColors.surfaceContainerLow,
+                            backgroundColor: Theme.of(context).colorScheme.surfaceContainerLow,
                             shape: const CircleBorder(),
                           ),
                         ),
@@ -287,7 +287,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: AppColors.surfaceContainer,
+        color: Theme.of(context).colorScheme.surfaceContainer,
         borderRadius: BorderRadius.circular(12),
         border: Border.all(color: AppColors.outlineVariant.withValues(alpha: 0.5)),
       ),

@@ -100,7 +100,7 @@ class _AddCatScreenState extends ConsumerState<AddCatScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
         title: const Text('Tambah Kucing'),
         centerTitle: true,
@@ -118,7 +118,7 @@ class _AddCatScreenState extends ConsumerState<AddCatScreen> {
                   width: 120,
                   height: 120,
                   decoration: BoxDecoration(
-                    color: AppColors.surfaceContainer,
+                    color: Theme.of(context).colorScheme.surfaceContainer,
                     shape: BoxShape.circle,
                     border: Border.all(color: AppColors.outlineVariant),
                   ),
