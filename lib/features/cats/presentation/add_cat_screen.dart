@@ -43,11 +43,11 @@ class _AddCatScreenState extends ConsumerState<AddCatScreen> {
       builder: (context, child) {
         return Theme(
           data: Theme.of(context).copyWith(
-            colorScheme: const ColorScheme.light(
+            colorScheme: ColorScheme.light(
               primary: AppColors.primary,
               onPrimary: Colors.white,
               surface: AppColors.surface,
-              onSurface: AppColors.onSurface,
+              onSurface: context.onSurfaceColor,
             ),
           ),
           child: child!,
@@ -201,8 +201,8 @@ class _AddCatScreenState extends ConsumerState<AddCatScreen> {
                             : '${_selectedDate!.day}/${_selectedDate!.month}/${_selectedDate!.year}',
                         style: AppTextStyles.bodyMd.copyWith(
                           color: _selectedDate == null
-                              ? AppColors.onSurfaceVariant
-                              : AppColors.onSurface,
+                              ? context.onSurfaceVariantColor
+                              : context.onSurfaceColor,
                         ),
                       ),
                       const Icon(Icons.calendar_today, color: AppColors.primary),

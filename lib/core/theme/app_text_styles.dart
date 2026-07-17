@@ -18,21 +18,21 @@ class AppTextStyles {
     fontWeight: FontWeight.w700,
     height: 64 / 57,
     letterSpacing: -0.25,
-    color: AppColors.onBackground,
+
   );
 
   static TextStyle headlineLg = GoogleFonts.hankenGrotesk(
     fontSize: 32,
     fontWeight: FontWeight.w600,
     height: 40 / 32,
-    color: AppColors.onBackground,
+
   );
 
   static TextStyle headlineLgMobile = GoogleFonts.hankenGrotesk(
     fontSize: 28,
     fontWeight: FontWeight.w600,
     height: 36 / 28,
-    color: AppColors.onBackground,
+
   );
 
   static TextStyle titleMd = GoogleFonts.hankenGrotesk(
@@ -40,21 +40,21 @@ class AppTextStyles {
     fontWeight: FontWeight.w600,
     height: 24 / 16,
     letterSpacing: 0.15,
-    color: AppColors.onSurface,
+
   );
 
   static TextStyle bodyLg = GoogleFonts.hankenGrotesk(
     fontSize: 16,
     fontWeight: FontWeight.w400,
     height: 24 / 16,
-    color: AppColors.onSurface,
+
   );
 
   static TextStyle bodyMd = GoogleFonts.hankenGrotesk(
     fontSize: 14,
     fontWeight: FontWeight.w400,
     height: 20 / 14,
-    color: AppColors.onSurface,
+
   );
 
   // --- JetBrains Mono (Labels & Technical Data) ---
@@ -63,14 +63,14 @@ class AppTextStyles {
     fontSize: 12,
     fontWeight: FontWeight.w500,
     height: 16 / 12,
-    color: AppColors.onSurfaceVariant,
+
   );
 
   static TextStyle labelSm = GoogleFonts.jetBrainsMono(
     fontSize: 11,
     fontWeight: FontWeight.w500,
     height: 16 / 11,
-    color: AppColors.onSurfaceVariant,
+
   );
 
   // Specific usage helpers
@@ -93,6 +93,6 @@ class AppTextStyles {
     fontSize: 16,
     fontWeight: FontWeight.w400,
     height: 1.6,
-    color: AppColors.onSurfaceVariant,
+
   );
 }

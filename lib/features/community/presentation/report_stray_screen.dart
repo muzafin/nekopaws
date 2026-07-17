@@ -177,7 +177,7 @@ class _ReportStrayScreenState extends ConsumerState<ReportStrayScreen> {
     return Scaffold(
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
-        title: Text('Lapor Kucing Liar', style: AppTextStyles.headlineLgMobile.copyWith(color: AppColors.onBackground)),
+        title: Text('Lapor Kucing Liar', style: AppTextStyles.headlineLgMobile.copyWith(color: context.scaffoldColor)),
         backgroundColor: Theme.of(context).colorScheme.surface,
         elevation: 0,
         iconTheme: const IconThemeData(color: AppColors.primary),
@@ -212,7 +212,7 @@ class _ReportStrayScreenState extends ConsumerState<ReportStrayScreen> {
                           children: [
                             Icon(Icons.camera_alt, size: 48, color: AppColors.primary.withValues(alpha: 255 * 0.5)),
                             const SizedBox(height: 8),
-                            Text('Ketuk untuk Ambil Foto', style: AppTextStyles.bodyMd.copyWith(color: AppColors.onSurfaceVariant)),
+                            Text('Ketuk untuk Ambil Foto', style: AppTextStyles.bodyMd.copyWith(color: context.onSurfaceVariantColor)),
                           ],
                         )
                       : Align(
@@ -243,7 +243,7 @@ class _ReportStrayScreenState extends ConsumerState<ReportStrayScreen> {
                     },
                     selectedColor: AppColors.primary.withValues(alpha: 255 * 0.2),
                     labelStyle: TextStyle(
-                      color: isSelected ? AppColors.primary : AppColors.onSurfaceVariant,
+                      color: isSelected ? AppColors.primary : context.onSurfaceVariantColor,
                       fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
                     ),
                   );

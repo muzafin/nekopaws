@@ -98,7 +98,7 @@ class CatsDashboardScreen extends ConsumerWidget {
             Text(
               'Tambahkan profil kucing pertamamu untuk mulai mencatat jadwal makan dan rekam medisnya.',
               textAlign: TextAlign.center,
-              style: AppTextStyles.bodyMd.copyWith(color: AppColors.onSurfaceVariant),
+              style: AppTextStyles.bodyMd.copyWith(color: context.onSurfaceVariantColor),
             ),
             const SizedBox(height: 32),
             NekoButton(
@@ -232,7 +232,7 @@ class CatsDashboardScreen extends ConsumerWidget {
               cat.name,
               style: AppTextStyles.labelMd.copyWith(
                 fontWeight: FontWeight.bold,
-                color: AppColors.onSurface,
+                color: context.onSurfaceColor,
               ),
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
@@ -241,7 +241,7 @@ class CatsDashboardScreen extends ConsumerWidget {
               Text(
                 cat.breed!,
                 style: AppTextStyles.labelSm.copyWith(
-                  color: AppColors.onSurfaceVariant,
+                  color: context.onSurfaceVariantColor,
                 ),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,

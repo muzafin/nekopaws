@@ -39,7 +39,7 @@ class OnboardingPage extends StatelessWidget {
           Text(
             title,
             style: AppTextStyles.headlineLgMobile.copyWith(
-              color: AppColors.onBackground,
+              color: context.scaffoldColor,
               height: 1.2,
             ),
           ),
@@ -47,7 +47,7 @@ class OnboardingPage extends StatelessWidget {
           Text(
             description,
             style: AppTextStyles.bodyLg.copyWith(
-              color: AppColors.onSurfaceVariant,
+              color: context.onSurfaceVariantColor,
               height: 1.6,
             ),
           ),

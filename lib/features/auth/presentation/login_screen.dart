@@ -114,7 +114,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
                         Text(
                           AppStrings.loginSubtitle,
                           style: AppTextStyles.bodyMd.copyWith(
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                         ),
                         const SizedBox(height: 32),
@@ -125,9 +125,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
                           hint: AppStrings.emailHint,
                           controller: _emailController,
                           keyboardType: TextInputType.emailAddress,
-                          prefixIcon: const Icon(
+                          prefixIcon: Icon(
                             Icons.email_outlined,
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                           textInputAction: TextInputAction.next,
                           validator: (v) {
@@ -144,9 +144,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
                           hint: AppStrings.passwordHint,
                           controller: _passwordController,
                           obscureText: true,
-                          prefixIcon: const Icon(
+                          prefixIcon: Icon(
                             Icons.lock_outline_rounded,
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                           textInputAction: TextInputAction.done,
                           onSubmitted: (_) => _onLogin(),
@@ -225,7 +225,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen>
                             text: TextSpan(
                               text: AppStrings.noAccount,
                               style: AppTextStyles.bodyMd.copyWith(
-                                color: AppColors.onSurfaceVariant,
+                                color: context.onSurfaceVariantColor,
                               ),
                               children: [
                                 WidgetSpan(

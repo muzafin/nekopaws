@@ -110,9 +110,9 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                         // Back button
                         IconButton(
                           onPressed: () => context.pop(),
-                          icon: const Icon(
+                          icon: Icon(
                             Icons.arrow_back_rounded,
-                            color: AppColors.onSurface,
+                            color: context.onSurfaceColor,
                           ),
                           padding: EdgeInsets.zero,
                           style: IconButton.styleFrom(
@@ -135,7 +135,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                         Text(
                           AppStrings.registerSubtitle,
                           style: AppTextStyles.bodyMd.copyWith(
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                         ),
                         const SizedBox(height: 28),
@@ -145,9 +145,9 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                           label: AppStrings.nameLabel,
                           hint: AppStrings.nameHint,
                           controller: _nameController,
-                          prefixIcon: const Icon(
+                          prefixIcon: Icon(
                             Icons.person_outline_rounded,
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                           textInputAction: TextInputAction.next,
                           validator: (v) {
@@ -164,9 +164,9 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                           hint: AppStrings.emailHint,
                           controller: _emailController,
                           keyboardType: TextInputType.emailAddress,
-                          prefixIcon: const Icon(
+                          prefixIcon: Icon(
                             Icons.email_outlined,
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                           textInputAction: TextInputAction.next,
                           validator: (v) {
@@ -183,9 +183,9 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                           hint: AppStrings.passwordHint,
                           controller: _passwordController,
                           obscureText: true,
-                          prefixIcon: const Icon(
+                          prefixIcon: Icon(
                             Icons.lock_outline_rounded,
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                           textInputAction: TextInputAction.next,
                           validator: (v) {
@@ -202,9 +202,9 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                           hint: AppStrings.confirmPasswordHint,
                           controller: _confirmPasswordController,
                           obscureText: true,
-                          prefixIcon: const Icon(
+                          prefixIcon: Icon(
                             Icons.lock_outline_rounded,
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                           textInputAction: TextInputAction.done,
                           onSubmitted: (_) => _onRegister(),
@@ -234,7 +234,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
                             text: TextSpan(
                               text: AppStrings.hasAccount,
                               style: AppTextStyles.bodyMd.copyWith(
-                                color: AppColors.onSurfaceVariant,
+                                color: context.onSurfaceVariantColor,
                               ),
                               children: [
                                 WidgetSpan(
@@ -304,7 +304,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen>
               'Dengan mendaftar, kamu menyetujui Syarat & Ketentuan serta Kebijakan Privasi Nekopaws.',
               style: AppTextStyles.bodyMd.copyWith(
                 fontSize: 12,
-                color: AppColors.onSurfaceVariant,
+                color: context.onSurfaceVariantColor,
                 height: 1.5,
               ),
             ),

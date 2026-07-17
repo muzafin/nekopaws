@@ -73,7 +73,7 @@ class _CommunityScreenState extends ConsumerState<CommunityScreen> {
       appBar: AppBar(
         title: Text(
           'Peta Komunitas',
-          style: AppTextStyles.headlineLgMobile.copyWith(color: AppColors.onBackground),
+          style: AppTextStyles.headlineLgMobile.copyWith(color: context.scaffoldColor),
         ),
         backgroundColor: Theme.of(context).colorScheme.surface,
         elevation: 0,
@@ -354,7 +354,7 @@ class _CommunityScreenState extends ConsumerState<CommunityScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(label, style: AppTextStyles.labelMd.copyWith(color: AppColors.onSurfaceVariant)),
+              Text(label, style: AppTextStyles.labelMd.copyWith(color: context.onSurfaceVariantColor)),
               const SizedBox(height: 2),
               Text(value, style: AppTextStyles.bodyLg),
             ],

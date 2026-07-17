@@ -218,7 +218,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                         },
                       ),
                       _ToggleTile(
-                        icon: Icons.dark_mode_outlined,
+                        key: const ValueKey('dark_toggle'), icon: Icons.dark_mode_outlined,
                         iconColor: Colors.indigo,
                         label: 'Mode Gelap',
                         subtitle: 'Aktifkan tema gelap aplikasi',
@@ -238,7 +238,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                     title: 'Notifikasi Lokal',
                     children: [
                       _MenuTile(
-                        icon: Icons.notifications_active_outlined,
+                        key: const ValueKey('notif_toggle'), icon: Icons.notifications_active_outlined,
                         iconColor: Colors.orange,
                         label: 'Uji Notifikasi Sekarang',
                         onTap: _testNotificationNow,
@@ -304,7 +304,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                   Center(
                     child: Text(
                       'NekoPaws v1.0.0 · Dibuat dengan ❤️',
-                      style: AppTextStyles.labelSm.copyWith(color: AppColors.onSurfaceVariant),
+                      style: AppTextStyles.labelSm.copyWith(color: context.onSurfaceVariantColor),
                     ),
                   ),
                 ],
@@ -371,7 +371,7 @@ class _StatCard extends StatelessWidget {
             Text(value, style: AppTextStyles.titleMd.copyWith(fontSize: 20)),
             Text(
               label,
-              style: AppTextStyles.labelSm.copyWith(color: AppColors.onSurfaceVariant),
+              style: AppTextStyles.labelSm.copyWith(color: context.onSurfaceVariantColor),
             ),
           ],
         ),
@@ -393,7 +393,7 @@ class _SectionCard extends StatelessWidget {
       children: [
         Padding(
           padding: const EdgeInsets.only(left: 4, bottom: 8),
-          child: Text(title, style: AppTextStyles.labelMd.copyWith(color: AppColors.onSurfaceVariant)),
+          child: Text(title, style: AppTextStyles.labelMd.copyWith(color: context.onSurfaceVariantColor)),
         ),
         Container(
           decoration: BoxDecoration(
@@ -416,7 +416,7 @@ class _ToggleTile extends StatelessWidget {
   final bool value;
   final ValueChanged<bool> onChanged;
 
-  const _ToggleTile({
+  const _ToggleTile({ super.key,
     required this.icon,
     required this.iconColor,
     required this.label,
@@ -455,6 +455,7 @@ class _MenuTile extends StatelessWidget {
   final VoidCallback onTap;
 
   const _MenuTile({
+    super.key,
     required this.icon,
     required this.iconColor,
     required this.label,
@@ -473,7 +474,7 @@ class _MenuTile extends StatelessWidget {
         child: Icon(icon, color: iconColor, size: 20),
       ),
       title: Text(label, style: AppTextStyles.bodyMd.copyWith(fontWeight: FontWeight.w500)),
-      trailing: const Icon(Icons.chevron_right, color: AppColors.onSurfaceVariant),
+      trailing: Icon(Icons.chevron_right, color: context.onSurfaceVariantColor),
       onTap: onTap,
     );
   }

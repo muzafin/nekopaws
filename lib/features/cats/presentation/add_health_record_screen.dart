@@ -52,11 +52,11 @@ class _AddHealthRecordScreenState extends ConsumerState<AddHealthRecordScreen> {
       builder: (context, child) {
         return Theme(
           data: Theme.of(context).copyWith(
-            colorScheme: const ColorScheme.light(
+            colorScheme: ColorScheme.light(
               primary: AppColors.primary,
               onPrimary: Colors.white,
               surface: AppColors.surface,
-              onSurface: AppColors.onSurface,
+              onSurface: context.onSurfaceColor,
             ),
           ),
           child: child!,
@@ -254,13 +254,13 @@ class _AddHealthRecordScreenState extends ConsumerState<AddHealthRecordScreen> {
             Text(
               date == null ? hint : '${date.day}/${date.month}/${date.year}',
               style: AppTextStyles.bodyMd.copyWith(
-                color: date == null ? AppColors.onSurfaceVariant : AppColors.onSurface,
+                color: date == null ? context.onSurfaceVariantColor : context.onSurfaceColor,
               ),
             ),
             if (isOptional && date != null)
               GestureDetector(
                 onTap: () => setState(() => _nextDueDate = null),
-                child: const Icon(Icons.close, color: AppColors.onSurfaceVariant),
+                child: Icon(Icons.close, color: context.onSurfaceVariantColor),
               )
             else
               const Icon(Icons.calendar_today, color: AppColors.primary),

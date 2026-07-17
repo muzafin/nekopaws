@@ -153,7 +153,7 @@ class _AdoptionScreenState extends ConsumerState<AdoptionScreen> {
               title: Text(
                 'Adopsi Kucing',
                 style: AppTextStyles.headlineLgMobile.copyWith(
-                  color: AppColors.onBackground,
+                  color: context.scaffoldColor,
                   fontSize: 20,
                 ),
               ),
@@ -190,8 +190,8 @@ class _AdoptionScreenState extends ConsumerState<AdoptionScreen> {
                       onChanged: (v) => setState(() => _searchQuery = v),
                       decoration: InputDecoration(
                         hintText: 'Cari nama atau ras kucing...',
-                        hintStyle: AppTextStyles.bodyMd.copyWith(color: AppColors.onSurfaceVariant),
-                        prefixIcon: const Icon(Icons.search, color: AppColors.onSurfaceVariant),
+                        hintStyle: AppTextStyles.bodyMd.copyWith(color: context.onSurfaceVariantColor),
+                        prefixIcon: Icon(Icons.search, color: context.onSurfaceVariantColor),
                         border: InputBorder.none,
                         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
                       ),
@@ -212,7 +212,7 @@ class _AdoptionScreenState extends ConsumerState<AdoptionScreen> {
                           selectedColor: AppColors.primary.withValues(alpha: 0.15),
                           checkmarkColor: AppColors.primary,
                           labelStyle: TextStyle(
-                            color: isSelected ? AppColors.primary : AppColors.onSurfaceVariant,
+                            color: isSelected ? AppColors.primary : context.onSurfaceVariantColor,
                             fontWeight: isSelected ? FontWeight.bold : FontWeight.normal,
                           ),
                           side: BorderSide(
@@ -336,7 +336,7 @@ class _CatCard extends StatelessWidget {
                     cat.breed,
                     style: AppTextStyles.bodyMd.copyWith(
                       fontSize: 11,
-                      color: AppColors.onSurfaceVariant,
+                      color: context.onSurfaceVariantColor,
                     ),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
@@ -344,7 +344,7 @@ class _CatCard extends StatelessWidget {
                   const SizedBox(height: 6),
                   Row(
                     children: [
-                      const Icon(Icons.access_time, size: 12, color: AppColors.onSurfaceVariant),
+                      Icon(Icons.access_time, size: 12, color: context.onSurfaceVariantColor),
                       const SizedBox(width: 4),
                       Text(cat.age, style: AppTextStyles.labelSm),
                       const Spacer(),
@@ -414,7 +414,7 @@ class _AdoptionDetailSheet extends StatelessWidget {
               Center(
                 child: Text(
                   '${cat.breed} · ${cat.age} · ${cat.gender}',
-                  style: AppTextStyles.bodyMd.copyWith(color: AppColors.onSurfaceVariant),
+                  style: AppTextStyles.bodyMd.copyWith(color: context.onSurfaceVariantColor),
                 ),
               ),
               const SizedBox(height: 20),

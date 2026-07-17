@@ -41,11 +41,11 @@ class _AddFeedingScreenState extends ConsumerState<AddFeedingScreen> {
       builder: (context, child) {
         return Theme(
           data: Theme.of(context).copyWith(
-            colorScheme: const ColorScheme.light(
+            colorScheme: ColorScheme.light(
               primary: AppColors.primary,
               onPrimary: Colors.white,
               surface: AppColors.surface,
-              onSurface: AppColors.onSurface,
+              onSurface: context.onSurfaceColor,
             ),
           ),
           child: child!,
@@ -159,8 +159,8 @@ class _AddFeedingScreenState extends ConsumerState<AddFeedingScreen> {
                             : '${_selectedTime!.hour.toString().padLeft(2, '0')}:${_selectedTime!.minute.toString().padLeft(2, '0')}',
                         style: AppTextStyles.bodyMd.copyWith(
                           color: _selectedTime == null
-                              ? AppColors.onSurfaceVariant
-                              : AppColors.onSurface,
+                              ? context.onSurfaceVariantColor
+                              : context.onSurfaceColor,
                         ),
                       ),
                       const Icon(Icons.access_time, color: AppColors.primary),

@@ -90,7 +90,7 @@ class _CatDetailScreenState extends ConsumerState<CatDetailScreen>
                     TabBar(
                       controller: _tabController,
                       labelColor: AppColors.primary,
-                      unselectedLabelColor: AppColors.onSurfaceVariant,
+                      unselectedLabelColor: context.onSurfaceVariantColor,
                       indicatorColor: AppColors.primary,
                       tabs: const [
                         Tab(text: 'Info'),
@@ -165,7 +165,7 @@ class _CatDetailScreenState extends ConsumerState<CatDetailScreen>
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(label, style: AppTextStyles.labelSm.copyWith(color: AppColors.onSurfaceVariant)),
+            Text(label, style: AppTextStyles.labelSm.copyWith(color: context.onSurfaceVariantColor)),
             const SizedBox(height: 4),
             Text(value, style: AppTextStyles.bodyMd),
           ],
@@ -208,7 +208,7 @@ class _CatDetailScreenState extends ConsumerState<CatDetailScreen>
                 subtitle: Text(f.notes ?? '-'),
                 trailing: f.isFed
                     ? const Icon(Icons.check_circle, color: AppColors.statusHealthy)
-                    : const Icon(Icons.radio_button_unchecked, color: AppColors.onSurfaceVariant),
+                    : Icon(Icons.radio_button_unchecked, color: context.onSurfaceVariantColor),
               ),
             );
           },

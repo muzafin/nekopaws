@@ -145,7 +145,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
             TextButton(
               onPressed: _navigateToLogin,
               style: TextButton.styleFrom(
-                foregroundColor: AppColors.onSurfaceVariant,
+                foregroundColor: context.onSurfaceVariantColor,
                 backgroundColor:
                     AppColors.surfaceContainer.withValues(alpha: 0.6),
                 padding: const EdgeInsets.symmetric(
@@ -155,7 +155,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
               child: Text(
                 AppStrings.skipButton,
                 style: AppTextStyles.labelMd.copyWith(
-                  color: AppColors.onSurfaceVariant,
+                  color: context.onSurfaceVariantColor,
                 ),
               ),
             )
@@ -209,7 +209,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
                         : AppStrings.nextButton,
                     style: AppTextStyles.headlineLgMobile.copyWith(
                       fontSize: 20,
-                      color: AppColors.onSurface,
+                      color: context.onSurfaceColor,
                     ),
                   ),
                 ],
@@ -377,7 +377,7 @@ class _FloatingCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         boxShadow: [
           BoxShadow(
-            color: AppColors.onSurface.withValues(alpha: 0.08),
+            color: context.onSurfaceColor.withValues(alpha: 0.08),
             blurRadius: 12,
             offset: const Offset(0, 4),
           ),
@@ -433,7 +433,7 @@ class _FloatingProgressCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         boxShadow: [
           BoxShadow(
-            color: AppColors.onSurface.withValues(alpha: 0.08),
+            color: context.onSurfaceColor.withValues(alpha: 0.08),
             blurRadius: 12,
             offset: const Offset(0, 4),
           ),
@@ -499,7 +499,7 @@ class _FloatingStatCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(14),
         boxShadow: [
           BoxShadow(
-            color: AppColors.onSurface.withValues(alpha: 0.15),
+            color: context.onSurfaceColor.withValues(alpha: 0.15),
             blurRadius: 14,
             offset: const Offset(0, 4),
           ),

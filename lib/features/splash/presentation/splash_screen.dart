@@ -153,17 +153,17 @@ class _SplashScreenState extends State<SplashScreen>
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          const Icon(
+                          Icon(
                             Icons.pets,
                             size: 16,
-                            color: AppColors.onSurfaceVariant,
+                            color: context.onSurfaceVariantColor,
                           ),
                           const SizedBox(width: 6),
                           Text(
                             'NURTURING EXCELLENCE',
                             style: AppTextStyles.labelSm.copyWith(
                               letterSpacing: 2.0,
-                              color: AppColors.onSurfaceVariant
+                              color: context.onSurfaceVariantColor
                                   .withValues(alpha: 0.5),
                             ),
                           ),
@@ -193,10 +193,10 @@ class _SplashScreenState extends State<SplashScreen>
                   Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const Icon(
+                      Icon(
                         Icons.verified_user_outlined,
                         size: 14,
-                        color: AppColors.onSurfaceVariant,
+                        color: context.onSurfaceVariantColor,
                       ),
                       const SizedBox(width: 4),
                       Text(

@@ -112,7 +112,7 @@ class _BookmarkScreenState extends State<BookmarkScreen> {
                       Text(
                         'Bookmark laporan kucing liar dari tab Komunitas\nuntuk menyimpannya di sini.',
                         textAlign: TextAlign.center,
-                        style: AppTextStyles.bodyMd.copyWith(color: AppColors.onSurfaceVariant),
+                        style: AppTextStyles.bodyMd.copyWith(color: context.onSurfaceVariantColor),
                       ),
                     ],
                   ),
